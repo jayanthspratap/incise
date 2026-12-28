@@ -1,0 +1,10 @@
+# Python 3.10. The model itself needs the packages in config.sh.
+numpy==1.26.4
+pandas==2.2.2
+opencv-python-headless==4.10.0.84
+pydicom==2.4.4
+pillow==10.4.0
+matplotlib==3.8.4
+tqdm==4.66.4
+ipython==8.18.1
+jupyter
